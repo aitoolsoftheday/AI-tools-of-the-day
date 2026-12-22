@@ -27,6 +27,7 @@
 
 ## Image Generation & Editing
 - [Black Forest Labs (FLUX)](https://aitoolsoftheday.com/ai-tools/black-forest-labs) - Image generation and editing models, API and open weights. `Open Source`
+- [Pixmint](https://pixmint.ai/image-to-image) - Edit photos with text prompts and reference images to change outfits or backgrounds. Photo edits require sign-in and credits. `Freemium`
 
 ## Video
 - [Runway ML](https://aitoolsoftheday.com/ai-tools/runway-ml) - AI creative suite for generating and editing video. `Freemium`
